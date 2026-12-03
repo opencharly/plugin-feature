@@ -65,5 +65,5 @@ JetKVM's uClibc userland) runs. Nothing extra is needed to use it: install
 - Owning skill: `/charly-feature:feature` — `charly feature list|pending|validate`,
   carried by this repo's own `feature-skill:` entity in `charly.yml`.
 - `/charly-check:check` — the ADE run + grading flow.
-- `/charly-internals:strict-policy` — the RDD/ADE/SDD discipline.
+- `/charly-internals:spike` — RDD; `/charly-internals:design` — SDD.
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI.
