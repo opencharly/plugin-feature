@@ -58,7 +58,7 @@ JetKVM's uClibc userland) runs. Nothing extra is needed to use it: install
   `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`) + the
   `feature-skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
