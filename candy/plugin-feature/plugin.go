@@ -39,7 +39,8 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // reverse channel) — together with the plugin's OWN self-contained CUE schema (schema/feature.cue),
 // served over Describe via sdk.NewMeta — there is NO schema-less plugin.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta([]sdk.ProvidedCapability{{Class: "command", Word: "feature"}},
+	return sdk.NewMeta(
+		[]sdk.ProvidedCapability{{Class: "command", Word: "feature"}},
 		schemaFS)
 }
 
