@@ -1,12 +1,10 @@
 plugin-feature:
     candy:
         description: |-
-            COMPILED-IN charly COMMAND-class plugin (command:feature) serving the externalized
+            COMPILED-IN charly COMMAND-class plugin (command:feature) serving the
             `charly feature …` CLI — the plan-shaped-description inspection surface
             (list / pending / validate). The plugin OWNS the subcommand grammar, the output
-            formatting (command.go: runFeatureCLI) AND the project ENUMERATION — the former
-            "feature" HostBuild seam's body (charly/host_build_feature.go) is DELETED (K-wave 2
-            cone R6): the loader is plugin-reachable, so enumerateFeatures loads the project
+            formatting (command.go: runFeatureCLI) AND the project ENUMERATION: the loader is plugin-reachable, so enumerateFeatures loads the project
             PLUGIN-SIDE over the reverse channel via loaderkit (LoadUnifiedViaExecutor +
             ProjectCandiesScanned + FinalizeScannedCandies) and flattens every kind: entity's plan
             into plain DATA (per-entity kind/name/description/plan, spec.FeatureEntity). The Step
