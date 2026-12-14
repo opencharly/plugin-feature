@@ -131,9 +131,9 @@ func enumerateFeatures(ctx context.Context, exec *sdk.Executor, dir, filter stri
 // snapshot over the EXISTING "loader-threaded" host leg + the build vocabulary. The feature command
 // runs with the zero vocabulary (RegisterBuildVocabulary is only reached by the deploy path), so
 // spec.NewCandyVocab(nil) matches the former host path's bare-command behavior exactly.
-func candyParseDoc(ctx context.Context, exec *sdk.Executor) func(string) (*spec.CandyYAML, error) {
+func candyParseDoc(ctx context.Context, exec *sdk.Executor) func(string) (*spec.CandyYAML, []spec.WordUse, error) {
 	threaded := loaderkit.LoaderThreadedViaExecutor(ctx, exec)
-	return func(path string) (*spec.CandyYAML, error) {
+	return func(path string) (*spec.CandyYAML, []spec.WordUse, error) {
 		return loaderkit.ParseCandyManifest(path, threaded, spec.NewCandyVocab(nil))
 	}
 }
